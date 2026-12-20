@@ -3,7 +3,9 @@
 A lightweight **Google Apps Script** utility that turns a raw localization string sheet into an actionable QA workflow with one click from a custom `QA Tools` menu.
 
 ## Demo
-<img width="640" height="360" alt="04 Sheets" src="https://github.com/user-attachments/assets/77b5e8f7-6056-43d0-ac92-5c03ada48bed" />
+
+https://github.com/user-attachments/assets/f0fe22d8-9ff8-4798-98c1-9f7edaadab57
+
 
 ## What It Does
 - **Custom Menu (`QA Tools`):** Adds a one-click action directly inside the Google Sheets toolbar.
